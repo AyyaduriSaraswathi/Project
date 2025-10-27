@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrendyMart - Your Ultimate E-Commerce Store</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f8f9fa;
+        }
+        .hero-section {
+            background: linear-gradient(135deg, #ff6b6b 0%, #4ecdc4 100%);
+            color: white;
+            padding: 100px 0;
+            text-align: center;
+        }
+        .product-card {
+            border: none;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        .product-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        .product-image {
+            height: 200px;
+            object-fit: cover;
+            border-radius: 10px 10px 0 0;
+        }
+        .cta-button {
+            background-color: #ff6b6b;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            transition: background-color 0.3s ease;
+        }
+        .cta-button:hover {
+            background-color: #616cb4;
+        }
+        .features {
+            padding: 50px 0;
+            background-color: white;
+        }
+        .feature-icon {
+            font-size: 3rem;
+            color: #4ecdc4;
+        }
+        .testimonials {
+            background-color: #f8f9fa;
+            padding: 50px 0;
+        }
+        .testimonial-card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Navigation Bar -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">TrendyMart</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#products">Products</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#features">Features</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <h1 class="display-4 fw-bold">Shop the Latest Trends</h1>
+            <p class="lead">Discover exclusive deals on fashion, electronics, and more. Fast shipping, easy returns, and unbeatable prices!</p>
+            <a href="#products" class="cta-button btn btn-primary">Shop Now</a>
+        </div>
+    </section>
+
+    <!-- Products Section -->
+    <section id="products" class="py-5">
+        <div class="container">
+            <h2 class="text-center mb-5">Featured Products</h2>
+            <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 mb-4">
+                    <div class="card product-card">
+                        <p class="container                                                                                                   ">Potli Bags For Return Gifts 2Pcs. Batwa for Wedding, Diwali - Jewellery Pouch</p>
+                        <img src="c:\Users\jaina\Downloads\WhatsApp_Image_2025-10-26_at_1.43.13_PM-removebg-preview (1).png"  height="300px" alt="Stylish Pouch" class="img-fluid mb-3">
+                        <div class="card-body">
+                            <h3 class="card-title text-info ">Potli Bags</h3>
+                            <p class="card-text">Potli bags small, decorated Indian drawstring pouches for carrying small items like jewelry, money, or as a gift bag for events like weddings.</p>
+                 
+                            <p class="fw-bold ">$50.99</p>
+                            <button class="cta-button btn btn-primary rounded-pill" onclick="addToCart('Premium Leather Pouch')">Add to Cart</button>
+                    <button class="cta-button btn btn-warning rounded-pill btn mt-4" onclick="addToCart('Premium Leather Pouch')">Buy at $50.00</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-5">
+                    <div class="card product-card ">
+                        <p>Potli Bags For Return Gifts 1Pcs. Batwa for Wedding, Diwali - Jewellery Pouch</p>
+                        <img src="c:\Users\jaina\Downloads\WhatsApp_Image_2025-10-26_at_1.43.14_PM__1_-removebg-preview (3).png" height="300px"  alt="Potil Bag" class="img-fluid mb-3">
+                        <div class="card-body">
+                            <h3 class="card-title text-center text-primary">Potli Bag</h3>
+                            <p class="card-text">Small, decorated Indian drawstring pouches for carrying small items like jewelry, money, or as a gift bag for events like weddings.</p>
+                            <p class="fw-bold">$25.00</p>
+                            <button class="cta-button btn btn-primary rounded-pill" onclick="addToCart('Wireless Headphones')">Add to Cart</button>
+                        <button class="cta-button btn btn-warning rounded-pill btn mt-4" onclick="addToCart('Premium Leather Pouch')">Buy at $25.00</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="card product-card">
+                        <p>Potli Bags For Return Gifts 1Pcs. Batwa for Wedding, Diwali - Jewellery Pouch</p>
+                        <img src="c:\Users\jaina\Downloads\WhatsApp_Image_2025-10-26_at_1.43.14_PM-removebg-preview.png" height="300px" alt="Potil Bag" class="img-fluid mb-3">
+                        <div class="card-body">
+                            <h3 class="card-title text-center text-primary">Potli Bag</h3>
+                            <p class="card-text">pouches for carrying small items like jewelry, money, or as a gift bag for events like weddings.</p>
+                            <p class="fw-bold">$25.00</p>
+                            <button class="cta-button btn btn-primary rounded-pill" onclick="addToCart('Smart Watch')">Add to Cart</button>
+                            <button class="cta-button btn btn-warning rounded-pill btn mt-4" onclick="addToCart('Premium Leather Pouch')">Buy at $25.00</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    </section>
+
+    <!-- Features Section -->
+    <section id="features" class="features">
+        <div class="container">
+            <h2 class="text-center mb-5">Why Shop with Us?</h2>
+            <div class="row">
+                <div class="col-md-4 text-center">
+                    <div class="feature-icon">🚚</div>
+                    <h4>Free Shipping</h4>
+                    <p>On orders over $50. Get your items delivered fast.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="feature-icon">🔒</div>
+                    <h4>Secure Payments</h4>
+                    <p>Safe and encrypted checkout for peace of mind.</p>
+                </div>
+                <div class="col-md-4 text-center">
+                    <div class="feature-icon">↩️</div>
+                    <h4>Easy Returns</h4>
+                    <p>Not satisfied? Return within 30 days for a full refund.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Contact Section -->
+    <section id="contact" class="py-5 bg-dark text-white">
+        <div class="container">
+            <h2 class="text-center mb-5">Contact Us</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <h5>Get in Touch</h5>
+                    <p>Email: support@trendymart.com</p>
+                    <p>Phone: (+91) 9562807777</p>
+                    <p>Address: Padur Chennai Trendy Street, Fashion City</p>
+                </div>
+                <div class="col-md-6">
+                    <form>
+                        <div class="mb-3">
+                            <input type="text" class="form-control" placeholder="Your Name" required>
+                        </div>
+                        <div class="mb-3">
+                            <input type="email" class="form-control" placeholder="Your Email" required>
+                        </div>
+                        <div class="mb-3">
+                            <textarea class="form-control" rows="3" placeholder="Your Message"></textarea>
+                        </div>
+                        <button type="submit" class="cta-button btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white text-center py-4">
+        <div class="container">
+              <p>&copy; 2025 TrendyMart. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <!-- Custom JavaScript -->
+    <script>
+        function addToCart(productName) {
+            alert(`${productName} added to cart! (Demo - integrate with your e-commerce backend)`);
+        }
+    </script>
+</body>
+</html>
